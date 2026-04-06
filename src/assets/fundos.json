@@ -1,0 +1,98 @@
+[
+  {
+    "codigo": "ITAUTESTE01",
+    "nome": "Fundo Teste",
+    "cnpj": "12.345.678/0001-90",
+    "codigoTipo": 1,
+    "nomeTipo": "Renda Fixa",
+    "patrimonio": 1500000.50
+  },
+  {
+    "codigo": "ITAUCORP01",
+    "nome": "Fundo Corporate",
+    "cnpj": "98.765.432/0001-56",
+    "codigoTipo": 2,
+    "nomeTipo": "Multimercado",
+    "patrimonio": 3200000.00
+  },
+  {
+    "codigo": "ITAUPREV02",
+    "nome": "Fundo Previdência",
+    "cnpj": "23.456.789/0001-12",
+    "codigoTipo": 3,
+    "nomeTipo": "Previdência",
+    "patrimonio": 870000.75
+  },
+  {
+    "codigo": "ITADIV03",
+    "nome": "Fundo Dividendos",
+    "cnpj": "45.678.123/0001-34",
+    "codigoTipo": 4,
+    "nomeTipo": "Ações",
+    "patrimonio": 5400000.90
+  },
+  {
+    "codigo": "ITAINFRA04",
+    "nome": "Fundo Infraestrutura",
+    "cnpj": "67.890.123/0001-78",
+    "codigoTipo": 5,
+    "nomeTipo": "Infraestrutura",
+    "patrimonio": 2100000.00
+  },
+  {
+    "codigo": "ITAINFRA04",
+    "nome": "Fundo Infraestrutura",
+    "cnpj": "67.890.123/0001-78",
+    "codigoTipo": 5,
+    "nomeTipo": "Infraestrutura",
+    "patrimonio": 2100000.00
+  },
+  {
+    "codigo": "ITAINFRA04",
+    "nome": "Fundo Infraestrutura",
+    "cnpj": "67.890.123/0001-78",
+    "codigoTipo": 5,
+    "nomeTipo": "Infraestrutura",
+    "patrimonio": 2100000.00
+  },
+  {
+    "codigo": "ITAINFRA04",
+    "nome": "Fundo Infraestrutura",
+    "cnpj": "67.890.123/0001-78",
+    "codigoTipo": 5,
+    "nomeTipo": "Infraestrutura",
+    "patrimonio": 2100000.00
+  },
+  {
+    "codigo": "ITAINFRA04",
+    "nome": "Fundo Infraestrutura",
+    "cnpj": "67.890.123/0001-78",
+    "codigoTipo": 5,
+    "nomeTipo": "Infraestrutura",
+    "patrimonio": 2100000.00
+  },
+  {
+    "codigo": "ITAINFRA04",
+    "nome": "Fundo Infraestrutura",
+    "cnpj": "67.890.123/0001-78",
+    "codigoTipo": 5,
+    "nomeTipo": "Infraestrutura",
+    "patrimonio": 2100000.00
+  },
+  {
+    "codigo": "ITAINFRA04",
+    "nome": "Fundo Infraestrutura",
+    "cnpj": "67.890.123/0001-78",
+    "codigoTipo": 5,
+    "nomeTipo": "Infraestrutura",
+    "patrimonio": 2100000.00
+  },
+  {
+    "codigo": "ITAINFRA04",
+    "nome": "Fundo Infraestrutura",
+    "cnpj": "67.890.123/0001-78",
+    "codigoTipo": 5,
+    "nomeTipo": "Infraestrutura",
+    "patrimonio": 2100000.00
+  }
+]

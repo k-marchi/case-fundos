@@ -1,0 +1,32 @@
+/* Quando estiver dentro do modal */
+
+:host-context(.fundo-modal-panel) {
+  display: flex;
+  flex-direction: column;   
+  align-items: center;      
+  gap: 16px;                
+  width: 100%;             
+  box-sizing: border-box;
+   padding: 15px;
+}   
+
+:host-context(.fundo-modal-panel) mat-form-field {
+  width: 100%;            
+  max-width: 500px;       
+}
+/* Quando estiver dentro do filtro */
+:host-context(.fundo-filter) {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 16px; 
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+}
+
+:host-context(.fundo-filter) mat-form-field {
+  flex: 0 0 auto;
+  min-width: 150px; 
+  margin-right: 16px;
+}

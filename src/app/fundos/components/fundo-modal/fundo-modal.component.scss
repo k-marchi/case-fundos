@@ -1,0 +1,35 @@
+.dialog-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+.btn-cancelar {
+  background-color: white;
+  color: #091b1e;
+  border: 1px solid #091b1e;
+  transition: 0.3s;
+}
+
+.btn-cancelar:hover {
+  background-color: #091b1e;
+  color: white;
+}
+
+.btn-salvar {
+  background-color: #091b1e;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn-salvar:disabled {
+  background-color: #091b1e !important;
+  opacity: 0.4; 
+  color: white;
+  cursor: not-allowed; 
+  pointer-events: all;
+}

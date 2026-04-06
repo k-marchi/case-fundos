@@ -1,0 +1,24 @@
+<h3 mat-dialog-title>
+  {{ isEdicao ? 'Editar Fundo' : 'Cadastro de Fundo' }}
+</h3>
+
+<app-fundo-form
+  [tipos]="tipos"
+  [fundo]="fundoSelecionado"
+  [editarCodigo]="!isEdicao"
+  (formChange)="onFormChange($event)">
+</app-fundo-form>
+
+<mat-dialog-actions align="end">
+  <button mat-button class="btn-cancelar" mat-dialog-close>
+    Cancelar
+  </button>
+
+  <button 
+    mat-raised-button 
+    class="btn-salvar"
+    (click)="salvar()"
+    [disabled]="!fundoFormValido">
+     {{ isEdicao ? 'Salvar' : 'Criar' }}
+  </button>
+</mat-dialog-actions>

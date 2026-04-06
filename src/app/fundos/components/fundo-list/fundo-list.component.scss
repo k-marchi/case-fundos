@@ -1,0 +1,76 @@
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+mat-form-field {
+  width: 200px;
+}
+
+table {
+  width: 90%;
+}
+
+.card{
+  padding: 15px;
+}
+
+.title{
+ color: #091b1e;
+ display: flex;
+}
+
+.line-green {
+    width: 21% !important;
+    border-bottom: 2px solid #9abd3a !important;
+    margin: -19px 0 15px 1px !important;
+}
+
+.header-container {
+  position: relative;
+}
+
+.btn-incluir {
+  background-color: #091b1e !important;
+  color: white !important;
+  transition: all 0.3s ease;
+  position: absolute;
+  right: 0;
+  top: 8px;
+}
+
+.acoes-cell {
+  width: 8%;
+}
+button.btn-excluir, button.btn-editar {
+  transform: translateX(-6px); 
+  min-width: 0;               
+  padding: 0 8px;       
+}
+.btn-excluir i {
+  color: red; 
+}
+
+.btn-editar i {
+  color: inherit;
+}
+
+.text-center{
+  margin: 20px;
+  text-align: center;
+}
+
+::ng-deep .mat-mdc-header-row {
+  background-color: #091b1e !important;
+  font-family: 'Open Sans', Arial, 'Trebuchet MS', 'Segoe UI', 'Helvetica', sans-serif;
+}
+
+::ng-deep .mat-mdc-header-cell {
+  color: white !important;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+

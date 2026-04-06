@@ -1,0 +1,36 @@
+<mat-card class="card">
+
+    <span class="title">
+    <h3>
+        Encontrar Fundos
+    </h3>
+    <div class="line-green"></div>
+    </span>
+
+    <div class="filters">
+        <div class="fundo-filter" style="width: 100%;">
+            <app-fundo-form 
+            [tipos]="tipos"
+            [formGroup]="filtroForm"
+            (formChange)="onFormChange($event)"
+            >
+            </app-fundo-form>
+        </div>
+
+        <div class="filter-actions">
+            <button 
+            mat-button 
+            class="btn-cancelar" 
+            [disabled]="!fundoFormValido" 
+            (click)="limpar()">Limpar</button>
+            <button 
+            mat-raised-button 
+            class="btn-custom" 
+            [disabled]="!fundoFormValido"  
+            (click)="filtrar()"> 
+            <i class="bi bi-funnel"></i> Filtrar</button>
+        </div>
+    </div>
+
+
+</mat-card>
