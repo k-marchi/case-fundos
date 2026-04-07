@@ -38,6 +38,11 @@
             <td mat-cell *matCellDef="let f"> {{ f.nomeTipo }} </td>
         </ng-container>
 
+          <ng-container matColumnDef="patrimonio">
+            <th mat-header-cell *matHeaderCellDef mat-sort-header> Patrimônio </th>
+            <td mat-cell *matCellDef="let f"> {{ f.patrimonio | currency:'BRL':true:'1.2-2' }} </td>
+        </ng-container>
+
         <ng-container matColumnDef="acoes">
             <th mat-header-cell *matHeaderCellDef mat-sort-header> Ações </th>
             <td mat-cell *matCellDef="let f" class="acoes-cell">

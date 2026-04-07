@@ -14,10 +14,10 @@ describe('FundoListComponent', () => {
   let dialog: jasmine.SpyObj<MatDialog>;
   let messageService: jasmine.SpyObj<MessageService>;
 
-  const mockFundos = [
-    { codigo: '1', nome: 'Fund A', cnpj: '123', codigoTipo: 1 },
-    { codigo: '2', nome: 'Fund B', cnpj: '456', codigoTipo: 2 }
-  ] as any;
+const mockFundos = [
+  { codigo: '1', nome: 'Fund A', cnpj: '123', patrimonio: 1000000.00, codigoTipo: 1 },
+  { codigo: '2', nome: 'Fund B', cnpj: '456', patrimonio: 2000000.00, codigoTipo: 2 }
+] as any;
 
   beforeEach(async () => {
     fundoService = jasmine.createSpyObj('FundoService', ['loadInicial', 'getAll', 'delete']);

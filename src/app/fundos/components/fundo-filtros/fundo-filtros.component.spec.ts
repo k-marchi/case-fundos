@@ -30,6 +30,7 @@ export class FundoFiltrosComponent implements OnInit {
       codigo: [''],
       nome: [''],
       cnpj: [''],
+      patrimonio: [''],
       codigoTipo: ['']
     });
   }
@@ -42,9 +43,11 @@ export class FundoFiltrosComponent implements OnInit {
     const nome = values?.nome;
     const cnpj = values?.cnpj;
     const codigoTipo = values?.codigoTipo;
+    const patrimonio = values?.patrimonio;
     this.fundoFormValido = !!(
       (nome && nome.toString().trim()) ||
       (cnpj && cnpj.toString().trim()) ||
+      (patrimonio && patrimonio.toString().trim()) ||
       (codigoTipo !== null && codigoTipo !== undefined && codigoTipo !== '')
     );
   }
@@ -58,6 +61,7 @@ export class FundoFiltrosComponent implements OnInit {
       codigo: '',
       nome: '',
       cnpj: '',
+      patrimonio: '',
       codigoTipo: ''
     });
     this.clearFilter.emit();
@@ -96,6 +100,7 @@ describe('FundoFiltrosComponent', () => {
     expect(component.filtroForm.get('codigo')?.value).toBe('');
     expect(component.filtroForm.get('nome')?.value).toBe('');
     expect(component.filtroForm.get('cnpj')?.value).toBe('');
+    expect(component.filtroForm.get('patrimonio')?.value).toBe('');
     expect(component.filtroForm.get('codigoTipo')?.value).toBe('');
   });
 
@@ -134,6 +139,7 @@ describe('FundoFiltrosComponent', () => {
       codigo: '123',
       nome: 'Test Fund',
       cnpj: '12.345.678/0001-90',
+      patrimonio: '1,500,000.50',
       codigoTipo: 1
     });
     
@@ -143,6 +149,7 @@ describe('FundoFiltrosComponent', () => {
       codigo: '123',
       nome: 'Test Fund',
       cnpj: '12.345.678/0001-90',
+      patrimonio: '1,500,000.50',
       codigoTipo: 1
     });
   });
@@ -154,6 +161,7 @@ describe('FundoFiltrosComponent', () => {
       codigo: '123',
       nome: 'Test',
       cnpj: '123',
+      patrimonio: '1,000,000.00',
       codigoTipo: 1
     });
     
@@ -163,6 +171,7 @@ describe('FundoFiltrosComponent', () => {
     expect(component.filtroForm.get('codigo')?.value).toBe('');
     expect(component.filtroForm.get('nome')?.value).toBe('');
     expect(component.filtroForm.get('cnpj')?.value).toBe('');
+    expect(component.filtroForm.get('patrimonio')?.value).toBe('');
     expect(component.filtroForm.get('codigoTipo')?.value).toBe('');
   });
 
@@ -171,4 +180,5 @@ describe('FundoFiltrosComponent', () => {
     component.limpar();
     expect(component.clearFilter.emit).toHaveBeenCalled();
   });
+  
 });

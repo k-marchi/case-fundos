@@ -37,7 +37,8 @@ export class FundoFormComponent implements OnInit {
       codigo: [{ value: this.fundo?.codigo || '', disabled: !this.editarCodigo }, Validators.required],
       nome: [this.fundo?.nome || '', Validators.required],
       cnpj: [this.fundo?.cnpj || '', Validators.required],
-      codigoTipo: [this.fundo?.codigoTipo || '', Validators.required]
+      codigoTipo: [this.fundo?.codigoTipo || '', Validators.required],
+      patrimonio: [this.fundo?.patrimonio || '', Validators.required]
     });
   }
     this.emitFormChange();
@@ -63,7 +64,7 @@ export class FundoFormComponent implements OnInit {
   }
 
   clearFilter() {
-    this.form.reset({ codigo: '', nome: '', cnpj: '', codigoTipo: '' });
+    this.form.reset({ codigo: '', nome: '', cnpj: '', codigoTipo: '', patrimonio: '' });
     this.clear.emit();
   }
 }

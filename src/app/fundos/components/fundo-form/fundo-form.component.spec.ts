@@ -17,9 +17,9 @@ describe('FundoFormComponent', () => {
       imports: [
         ReactiveFormsModule,
         NoopAnimationsModule,
-        MatSelectModule,    // Necessário para mat-select
-        MatInputModule,     // Necessário para input matInput
-        MatFormFieldModule  // Necessário para mat-form-field
+        MatSelectModule,   
+        MatInputModule,     
+        MatFormFieldModule 
       ],
       schemas: [CUSTOM_ELEMENTS_SCHEMA]
     }).compileComponents();
@@ -37,6 +37,7 @@ describe('FundoFormComponent', () => {
     expect(component.form.get('codigo')?.value).toBe('');
     expect(component.form.get('nome')?.value).toBe('');
     expect(component.form.get('cnpj')?.value).toBe('');
+    expect(component.form.get('patrimonio')?.value).toBe('');
     expect(component.form.get('codigoTipo')?.value).toBe('');
   });
 
@@ -56,6 +57,7 @@ describe('FundoFormComponent', () => {
       codigo: '123',
       nome: 'Test Fund',
       cnpj: '12.345.678/0001-90',
+      patrimonio: '1,000,000.00',
       codigoTipo: 1
     });
     
@@ -84,6 +86,7 @@ describe('FundoFormComponent', () => {
       codigo: '123',
       nome: 'Test',
       cnpj: '456',
+      patrimonio: '1,000,000.00',
       codigoTipo: 2
     });
     
@@ -92,6 +95,7 @@ describe('FundoFormComponent', () => {
     expect(component.form.get('codigo')?.value).toBe('');
     expect(component.form.get('nome')?.value).toBe('');
     expect(component.form.get('cnpj')?.value).toBe('');
+    expect(component.form.get('patrimonio')?.value).toBe('');
     expect(component.form.get('codigoTipo')?.value).toBe('');
   });
 

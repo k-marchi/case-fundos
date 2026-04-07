@@ -16,7 +16,7 @@ import { ConfirmDialogComponent } from '../confirm-dialog/confirm-dialog.compone
 export class FundoListComponent implements OnInit {
   @ViewChild(MatPaginator) paginator!: MatPaginator;
 
-  displayedColumns: string[] = ['codigo', 'nome', 'cnpj', 'nomeTipo', 'acoes'];
+  displayedColumns: string[] = ['codigo', 'nome', 'cnpj', 'nomeTipo', 'patrimonio', 'acoes'];
   dataSource = new MatTableDataSource<Fundo>();
 
   loading = false; 
@@ -86,13 +86,14 @@ excluir(codigo: string) {
       return (!f.codigo || data.codigo.toString().includes(f.codigo.toString()))
           && (!f.nome || data.nome.toLowerCase().includes(f.nome.toLowerCase()))
           && (!f.cnpj || data.cnpj.includes(f.cnpj))
+          && (!f.patrimonio || data.patrimonio === f.patrimonio)
           && (!f.codigoTipo || data.codigoTipo === f.codigoTipo);
     };
 
-    this.dataSource.filter = JSON.stringify(filtro); // dispara o filtro
+    this.dataSource.filter = JSON.stringify(filtro); 
   }
 
   onClearFilter() {
-    this.dataSource.filter = ''; // limpa o filtro
+    this.dataSource.filter = ''; 
   }
 }
